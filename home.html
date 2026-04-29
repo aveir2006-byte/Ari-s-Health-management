@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ari's Health Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Ari's Health Management</h1>
+    <p>Here we help college students build healthy habits :)</p>
+</header>
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="nutrition.html">Nutrition</a>
+    <a href="fitness.html">Fitness</a>
+    <a href="mental.html">Mental Health</a>
+    <a href="time.html">Time Management</a>
+</nav>
+
+<div class="container">
+
+    <!-- Welcome -->
+    <div class="section">
+        <h2>Welcome</h2>
+        <p>
+            Being a college student is stressful. Trust me I know this all too personally. So this website helps college students improve their lifestyle by focusing on nutrition, fitness, mental health, and time management.
+        </p>
+    </div>
+
+    <!-- Why It Matters -->
+    <div class="section">
+        <h2>Why It Matters</h2>
+        <p>
+            Balancing school, work, and health can be difficult. This site provides simple tips to reduce stress and improve daily routines.
+        </p>
+    </div>
+
+    <!-- JavaScript Feature 1 -->
+    <div class="section">
+        <h2>Healthy Habit Generator</h2>
+
+        <p>Enter a number from 1 to 5 to get healthy habits:</p>
+
+        <input type="number" id="habitNum" placeholder="Enter number">
+
+        <br><br>
+
+        <button onclick="generateHabits()">Generate Habits</button>
+
+        <p id="output"></p>
+    </div>
+
+    <!-- JavaScript Feature 2 -->
+    <div class="section">
+        <h2>Goal Tracker</h2>
+
+        <p>Enter a goal and track your progress:</p>
+
+        <input type="text" id="goalInput" placeholder="Enter your goal">
+
+        <br><br>
+
+        <button onclick="addGoal()">Add Goal</button>
+
+        <ul id="goalList"></ul>
+    </div>
+
+</div>
+
+<footer>
+    <p>2026 Arianna Veira</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

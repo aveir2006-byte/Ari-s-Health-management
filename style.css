@@ -1,0 +1,96 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f9f5ff;
+    color: #3b2f5c;
+}
+
+/* Header */
+header {
+    background-color: #cdb4ff;
+    color: #2d1b4e;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #b8a2e3;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #2d1b4e;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Main Content */
+.container {
+    padding: 20px;
+}
+
+/* Section Boxes */
+.section {
+    background-color: #ffffff;
+    padding: 18px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Buttons */
+button {
+    background-color: #b8a2e3;
+    color: #2d1b4e;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a18cd1;
+    color: white;
+}
+
+/* Input Fields */
+input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #d6c7f7;
+}
+
+/* Goal List */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background-color: #f3e8ff;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+li button {
+    margin-left: 10px;
+    background-color: #a18cd1;
+    color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #b8a2e3;
+    color: #2d1b4e;
+    text-align: center;
+    padding: 12px;
+}
